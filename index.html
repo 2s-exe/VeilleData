@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Tech 2026 - Analyse & Visualisation des Données</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #38bdf8;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #94a3b8;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #38bdf8;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #facc15;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            font-size: 0.75rem;
+            border-radius: 20px;
+            background-color: #334155;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0f172a;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        .trend {
+            background-color: #0ea5e9;
+            color: #0f172a;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+        }
+
+        th {
+            background-color: #1e293b;
+            color: #38bdf8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Veille Tech 2026</h1>
+    <p>Analyse & Visualisation des Données</p>
+</header>
+
+<section>
+    <h2>Librairies JavaScript</h2>
+    <div class="grid">
+        <div class="card">
+            <span class="badge">Dashboard Web</span>
+            <h3>Chart.js</h3>
+            <ul>
+                <li>Simple et léger</li>
+                <li>Idéal pour dashboards SaaS</li>
+                <li>Plugins (zoom, annotations)</li>
+            </ul>
+        </div>
+        <div class="card">
+            <span class="badge">Data Science</span>
+            <h3>Plotly</h3>
+            <ul>
+                <li>Graphiques interactifs avancés</li>
+                <li>Support 3D & cartes</li>
+                <li>Compatible Python (Dash)</li>
+            </ul>
+        </div>
+        <div class="card">
+            <span class="badge">Custom</span>
+            <h3>D3.js</h3>
+            <ul>
+                <li>Contrôle total du rendu</li>
+                <li>Visualisations sur-mesure</li>
+                <li>Idéal storytelling data</li>
+            </ul>
+        </div>
+        <div class="card">
+            <span class="badge">Performance</span>
+            <h3>ECharts</h3>
+            <ul>
+                <li>Optimisé gros volumes</li>
+                <li>Support natif WebGL</li>
+                <li>Très utilisé en industrie</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Tendances 2026</h2>
+    <div class="trend">IA pour génération automatique de dashboards</div>
+    <div class="trend">Visualisation temps réel (IoT, DevOps)</div>
+    <div class="trend">Rendu GPU via WebGL</div>
+    <div class="trend">Embedded analytics dans les SaaS</div>
+</section>
+
+<section>
+    <h2>Comparatif Rapide</h2>
+    <table>
+        <tr>
+            <th>Outil</th>
+            <th>Facilité</th>
+            <th>Performance</th>
+            <th>Custom</th>
+            <th>Data Science</th>
+        </tr>
+        <tr>
+            <td>Chart.js</td>
+            <td>⭐⭐⭐⭐</td>
+            <td>⭐⭐⭐</td>
+            <td>⭐⭐</td>
+            <td>⭐</td>
+        </tr>
+        <tr>
+            <td>Plotly</td>
+            <td>⭐⭐⭐</td>
+            <td>⭐⭐⭐⭐</td>
+            <td>⭐⭐⭐⭐</td>
+            <td>⭐⭐⭐⭐</td>
+        </tr>
+        <tr>
+            <td>D3.js</td>
+            <td>⭐</td>
+            <td>⭐⭐⭐⭐</td>
+            <td>⭐⭐⭐⭐⭐</td>
+            <td>⭐⭐</td>
+        </tr>
+        <tr>
+            <td>ECharts</td>
+            <td>⭐⭐⭐</td>
+            <td>⭐⭐⭐⭐</td>
+            <td>⭐⭐⭐</td>
+            <td>⭐⭐</td>
+        </tr>
+    </table>
+</section>
+
+<footer>
+    © 2026 - Veille Tech Data & Visualisation
+</footer>
+
+</body>
+</html>
